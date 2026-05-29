@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght=0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    background-color: #f0f2f5; 
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+/* Caixa flutuante da imagem grande de fundo */
+body::before {
+    content: "";
+    position: fixed;
+    top: 25px;
+    left: 25px;
+    bottom: 25px;
+    right: 525px; 
+    background: url(https://raw.githubusercontent.com/IFPR-Desenvolvimento-Web/Formularios-atividade/refs/heads/main/market.webp) no-repeat center center;
+    background-size: cover; 
+    border-radius: 16px; 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    z-index: 1;
+}
+
+/* Adiciona a foto do professor no canto superior esquerdo da imagem */
+body::after {
+    content: "";
+    position: fixed;
+    top: 45px;
+    left: 45px;
+    width: 75px;
+    height: 75px;
+    background: url('https://media.licdn.com/dms/image/v2/C4E03AQHp1iRD1Oj-Ww/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1603589817717?e=2147483647&v=beta&t=BOhn8lv4NKA3slHJDGUUWftcDSOF7qo-UASRd3NNTrs') no-repeat center center;
+    background-size: cover;
+    border-radius: 50%; 
+    border: 3px solid #ffffff; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+    z-index: 2; 
+}
+
+h3 {
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+form {
+    width: 500px;
+    height: 100vh;
+    float: right;
+    background-color: #ffffff;
+    padding: 25px 50px;
+    box-shadow: -5px 0 25px rgba(0, 0, 0, 0.05);
+    overflow-y: auto; 
+}
+
+form .form-group {
+    margin-top: 15px;
+}
+
+/* CORREÇÃO AQUI: Adicionamos os seletores para ignorar os botões de rádio e novos checkboxes.
+   Isso faz com que os títulos (Nome, Email...) fiquem verdes, mas as opções internas fiquem pretas.
+*/
+label:not([for="html"], [for="css"], [for="js"], [for="javascript"], [for="php"], [for="portugal"], [for="scratch"], [name="jogador"], .opcao-inline, form .form-group label label) {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #2e7d32; /* Cor verde do seu tema atualizada aqui */
+}
+
+/* Estilização geral para TODAS as opções internas (tanto Jogadores quanto Habilidades) */
+form .form-group label label,
+[for="html"], [for="css"], [for="js"], [for="javascript"], [for="php"], [for="portugal"], [for="scratch"] {
+    margin-right: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px; 
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: normal;
+    color: #000000; /* Força o texto das opções a ficar PRETO */
+    transition: all 0.2s ease-in-out;
+}
+
+/* O efeitinho legal de hover serve tanto para os jogadores quanto para habilidades agora! */
+form .form-group label label:hover,
+[for="html"]:hover, [for="css"]:hover, [for="js"]:hover, [for="javascript"]:hover, [for="php"]:hover, [for="portugal"]:hover, [for="scratch"]:hover {
+    background-color: #e8f5e9; /* Fundo verde bem sutil combinando com o tema */
+    color: #2e7d32; /* Texto muda para verde no hover */
+    transform: translateY(-2px); 
+}
+
+/* Caixas arredondadas */
+input[type="text"],
+input[type="date"],
+input[type="email"],
+input[type="file"],
+input[type="tel"],
+input[type="password"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 12px; 
+    box-sizing: border-box;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: #2e7d32;
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.15);
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Botão de Enviar */
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 12px; 
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    transition: all 0.2s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #1b5e20;
+}
+
+button:active {
+    transform: scale(0.98);
+}
