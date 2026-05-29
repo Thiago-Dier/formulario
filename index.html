@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário do Thiaguinho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <form action="/submit" method="POST" onsubmit="return processar_formulario()">
+        <h3>Cadastre-se</h3>
+
+        <div class="form-group">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="nome completo...">
+        </div>
+
+        <div class="form-group">
+            <label for="data_nascimento">Data de Nascimento:</label>
+            <input type="date" id="data_nascimento" name="data_nascimento">
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
+        </div>
+
+        <div class="form-group">
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(45) 99999-9999">
+        </div>
+
+        <div class="form-group">
+            <label for="senha">Senha:</label>
+            <input type="password" id="senha" name="senha" placeholder="Digite uma senha segura">
+        </div>
+
+        <div class="form-group">
+            <label>Jogador Favorito</label>
+            <label for="cr7">
+                <input type="radio" id="cr7" name="jogador" value="C"> Cristiano Ronaldo
+            </label>
+            <label for="messi">
+                <input type="radio" id="messi" name="jogador" value="M"> Messi
+            </label>
+            <label for="Neymar">
+                <input type="radio" id="neymar" name="jogador" value="N"> Neymar
+            </label>
+        </div>
+
+        <div class="form-group">
+            <label>Habilidades: </label>
+            <label for="html">
+                <input type="checkbox" id="html" name="habilidades" value="HTML">HTML
+            </label>
+            <label for="css">
+                <input type="checkbox" id="css" name="habilidades" value="CSS">CSS
+            </label>
+            <label for="js">
+                <input type="checkbox" id="js" name="habilidades" value="JS">JavaScript
+            </label>
+            <label for="por">
+                <input type="checkbox" id="por" name="habilidades" value="POR">Portugol
+            </label>
+            <label for="scratch">
+                <input type="checkbox" id="scratch" name="habilidades" value="SCR">Scratch
+            </label>
+        </div>
+
+        <div class="form-group">
+            <label for="pais">País: </label>
+            <select id="pais" name="pais">
+                <option value="br">Brasil</option>
+                <option value="ar">Argentina</option>
+                <option value="py">Paraguai</option>
+                <option value="bn">Bangladesh</option>
+                <option value="vl">Valhalla</option>
+                <option value="fo">Foz do Iguaçu?</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="comentarios">Comentários: </label><br>
+            <textarea id="comentarios" name="comentarios" placeholder="Escreva seus comentários aqui..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <button type="submit">Enviar</button>
+        </div>
+    </form>
+
+    <script src="processa_formulario.js"></script>
+</body>
+
+</html>
