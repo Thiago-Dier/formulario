@@ -16,7 +16,6 @@ body {
     min-height: 100vh;
 }
 
-/* Caixa flutuante da imagem grande de fundo */
 body::before {
     content: "";
     position: fixed;
@@ -31,7 +30,6 @@ body::before {
     z-index: 1;
 }
 
-/* Adiciona a foto do professor no canto superior esquerdo da imagem */
 body::after {
     content: "";
     position: fixed;
@@ -68,19 +66,15 @@ form .form-group {
     margin-top: 15px;
 }
 
-/* CORREÇÃO AQUI: Adicionamos os seletores para ignorar os botões de rádio e novos checkboxes.
-   Isso faz com que os títulos (Nome, Email...) fiquem verdes, mas as opções internas fiquem pretas.
-*/
-label:not([for="html"], [for="css"], [for="js"], [for="javascript"], [for="php"], [for="portugal"], [for="scratch"], [name="jogador"], .opcao-inline, form .form-group label label) {
+label:not([for="html"], [for="css"], [for="js"], [for="javascript"], [for="php"], [for="por"], [for="scratch"], [name="jogador"], .opcao-inline, form .form-group label label) {
     display: block;
     margin-bottom: 8px;
     font-weight: 500;
-    color: #2e7d32; /* Cor verde do seu tema atualizada aqui */
+    color: #2e7d32;
 }
 
-/* Estilização geral para TODAS as opções internas (tanto Jogadores quanto Habilidades) */
 form .form-group label label,
-[for="html"], [for="css"], [for="js"], [for="javascript"], [for="php"], [for="portugal"], [for="scratch"] {
+[for="html"], [for="css"], [for="js"], [for="javascript"], [for="php"], [for="por"], [for="scratch"] {
     margin-right: 10px;
     display: inline-flex;
     align-items: center;
@@ -89,19 +83,17 @@ form .form-group label label,
     border-radius: 8px;
     cursor: pointer;
     font-weight: normal;
-    color: #000000; /* Força o texto das opções a ficar PRETO */
+    color: #000000;
     transition: all 0.2s ease-in-out;
 }
 
-/* O efeitinho legal de hover serve tanto para os jogadores quanto para habilidades agora! */
 form .form-group label label:hover,
-[for="html"]:hover, [for="css"]:hover, [for="js"]:hover, [for="javascript"]:hover, [for="php"]:hover, [for="portugal"]:hover, [for="scratch"]:hover {
-    background-color: #e8f5e9; /* Fundo verde bem sutil combinando com o tema */
-    color: #2e7d32; /* Texto muda para verde no hover */
+[for="html"]:hover, [for="css"]:hover, [for="js"]:hover, [for="javascript"]:hover, [for="php"]:hover, [for="por"]:hover, [for="scratch"]:hover {
+    background-color: #e8f5e9;
+    color: #2e7d32;
     transform: translateY(-2px); 
 }
 
-/* Caixas arredondadas */
 input[type="text"],
 input[type="date"],
 input[type="email"],
@@ -131,7 +123,6 @@ textarea {
     min-height: 80px;
 }
 
-/* Botão de Enviar */
 button {
     width: 100%;
     padding: 14px;
